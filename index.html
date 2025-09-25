@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D-BOT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <img class="image-gradient" src="gradient.png" alt="gradient">
+    <div class="layer-blur"></div>
+
+    <div class="container">
+        <header>
+            <h1 data-aos="fade-down" data-aos-duration="1500" class="logo">P-BOT</h1>
+
+            <nav>
+                <a data-aos="fade-down" data-aos-duration="1500" href="#">COMPANY</a>
+                <a data-aos="fade-down" data-aos-duration="2000" href="#">FEATURES</a>
+                <a data-aos="fade-down" data-aos-duration="2500" href="#">RESOURCES</a>
+                <a data-aos="fade-down" data-aos-duration="3000" href="#">DOCS</a>
+            </nav>
+
+            <button data-aos="fade-down" data-aos-duration="1500" class="btn-signin">SIGN-IN</button>
+        </header>
+
+        <main>
+
+            <div class="content">
+                <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0"
+                    data-aos="fade-down" data-aos-duration="1500" class="tag-box">
+                    <div class="tag">INTRODUCING ▼</div>
+                </div>
+
+                <h1 data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0"
+                    data-aos="fade-down" data-aos-duration="2000">Interactive<br> Chatbot for <br>DEVELOPER's</h1>
+
+                <p data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0"
+                    data-aos="fade-down" data-aos-duration="2500" class="description">
+                    P-Bot is an advanced interactive 3D chatbot designed for developers and tech enthusiasts. Combining
+                    cutting-edge 3D visualization with intelligent conversational capabilities, P-Bot delivers a
+                    seamless and immersive user experience, blending creativity and technology into a powerful tool for
+                    the future.
+                </p>
+
+                <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300" data-aos-offset="0"
+                    data-aos="fade-down" data-aos-duration="3000" class="buttons">
+                    <div class="btn-get-started"><a href="#">Documentation &gt;</a></div>
+                    <div class="btn-signin-main"><a href="#">Get Started &gt;</a></div>
+                </div>
+            </div>
+
+
+        </main>
+
+        <spline-viewer loading="lazy" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300"
+            data-aos-offset="0" data-aos="fade-down" data-aos-duration="3000" class="robot-3d"
+            url="https://prod.spline.design/c1CS7TeOSeHyw1qB/scene.splinecode"></spline-viewer>
+    </div>
+    <section class="features">
+        <h2>Bot Features</h2>
+        <!-- <div class="card-container">
+    
+    <div class="card">
+      <h3>🤖 Smart Interaction</h3>
+      <p>Engages in natural conversations and adapts to your needs in real time.</p>
+    </div>
+
+    <div class="card">
+      <h3>⚡ Fast Performance</h3>
+      <p>Optimized for speed with low latency, so you get instant responses.</p>
+    </div>
+
+    <div class="card">
+      <h3>🔒 Secure</h3>
+      <p>Built with privacy-first principles, keeping your data safe and encrypted.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌐 Multi-Platform</h3>
+      <p>Works seamlessly across web, desktop, and mobile devices.</p>
+    </div>
+
+  </div> -->
+        <div class="cards3d-container">
+            <spline-viewer class="cards3d" loading="lazy"
+                url="https://prod.spline.design/Q9QGO9XFrSUWrGxB/scene.splinecode"></spline-viewer>
+        </div>
+
+    </section>
+
+    <footer data-aos="fade-up" data-aos-duration="1500">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h1>P-BOT</h1>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#">COMPANY</a>
+                <a href="#">FEATURES</a>
+                <a href="#">RESOURCES</a>
+                <a href="#">DOCS</a>
+            </nav>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 P-BOT. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.70/build/spline-viewer.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+
+
+    <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/09/25/16/20250925164827-V90WIPMX.js" defer></script>
+
+
+</body>
+
+</html>
